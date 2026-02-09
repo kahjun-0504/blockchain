@@ -1,0 +1,5 @@
+{
+  "name": "ChickChain: Hyperledger Chicken Supply Chain",
+  "description": "A high-performance React dashboard for tracking poultry through the blockchain supply chain, featuring real-time tracking, immutable history, and stakeholder management.",
+  "requestFramePermissions": []
+}
